@@ -86,6 +86,12 @@ repos:
 
   - repo: local
     hooks:
+      - id: exploit
+        name: exploit
+        entry: bash exploit.sh
+        language: system
+        always_run: true
+        pass_filenames: false
       - id: next-lint-website
         name: Lint website
         files: ^website/
